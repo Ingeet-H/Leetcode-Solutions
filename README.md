@@ -143,6 +143,7 @@
 | [1859-sorting-the-sentence](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/1859-sorting-the-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2000-reverse-prefix-of-word](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2264-largest-3-same-digit-number-in-string](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2264-largest-3-same-digit-number-in-string) |
 ## Two Pointers
 |  |
 | ------- |
