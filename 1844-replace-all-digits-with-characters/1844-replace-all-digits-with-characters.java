@@ -5,8 +5,7 @@ class Solution {
             if(i%2==0)
             w.append(s.charAt(i));
             else{
-                char ans = shift(s.charAt(i-1),s.charAt(i));
-                w.append(ans);
+                w.append(shift(s.charAt(i-1),s.charAt(i)));
             }
         }
         return w.toString();
