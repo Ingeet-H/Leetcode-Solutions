@@ -59,6 +59,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3467-transform-array-by-parity](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/3467-transform-array-by-parity) |
@@ -351,6 +352,7 @@
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2104-sum-of-subarray-ranges](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Primality Test
 |  |
 | ------- |
@@ -409,4 +411,8 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
