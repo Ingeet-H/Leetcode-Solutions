@@ -356,6 +356,7 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0342-power-of-four) |
@@ -443,6 +444,7 @@
 | [0141-linked-list-cycle](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0148-sort-list) |
+| [0206-reverse-linked-list](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Ingeet-H/Leetcode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Merge Sort
 |  |
