@@ -10,25 +10,24 @@
  */
 class Solution {
     public ListNode rotateRight(ListNode head, int k) {
-        if(head==null||head.next==null)
-        return head;
-        int l = 0;
-        ListNode temp = head;
-        while(temp!=null){
-            l++;
-            temp = temp.next;
+        if(k<=0||head==null||head.next==null){
+            return head;
         }
-        for(int i = 1;i<=(k%l);i++){
-            ListNode prev = null;
-            ListNode current = head;
-            while(current!=null&&current.next!=null){
-                prev = current;
-                current = current.next;
-            }
-            current.next = head;
-            head = current;
-            prev.next = null;
+        ListNode last = head;
+        int length = 1;
+        while(last.next!=null){
+            last = last.next;
+            length++;
         }
+        last.next = head;
+        int rotations = k%length;
+        int skip = length-rotations;
+        ListNode newLast = head;
+        for(int i = 0;i<skip-1;i++){
+            newLast = newLast.next;
+        }
+        head = newLast.next;
+        newLast.next = null;
         return head;
     }
 }
