@@ -16,13 +16,13 @@ class Solution {
         ListNode current = head;
         ListNode prev = null;
         while(true){
-             ListNode check = current;
-             int count = 0;
-            while(check != null && count < k){
+            ListNode check = current;
+            int count = 0;
+            while(check!=null&&count<k){
                 check = check.next;
                 count++;
             }
-            if(count < k){
+            if(count<k){
                 break;
             }
             ListNode last = prev;
